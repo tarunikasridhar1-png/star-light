@@ -1,0 +1,6 @@
+{
+  "name": "Star Light",
+  "description": "Star Light is a next-generation video streaming platform combining vertical scrolling feeds, widescreen cinema, real-time live broadcasts, and AI-powered music, video animation, search grounding, voice conversation, and video analysis.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
